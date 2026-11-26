@@ -7,15 +7,15 @@
     <description>Most recent updates to Collegiate</description>
     <language>en</language>
     <item>
-      <title>Version 5.5.0</title>
-      <sparkle:version>5.5.0+50</sparkle:version>
+      <title>Version 1.9.9</title>
+      <sparkle:version>1.9.9+52</sparkle:version>
       <collegiate:force>false</collegiate:force>
       <collegiate:lockout>false</collegiate:lockout>
       <description>
         <![CDATA[
-          <h2>What's New in 5.5.0</h2>
+          <h2>What's New in 1.9.9</h2>
 
-          <h3>Teacher 360Ã‚Â° Executive Dossier</h3>
+          <h3>Teacher 360Ãƒâ€šÃ‚Â° Executive Dossier</h3>
           <ul>
             <li>Full interactive faculty profile dialog with teaching allocations, weekly timetable, attendance log, payroll slips, quality walkthrough reviews, and issued certificates.</li>
             <li>1-Click actions for direct salary collection and quick profile editing.</li>
@@ -55,9 +55,9 @@
           </ul>
         ]]>
       </description>
-      <pubDate>Tue, 17 Nov 2026 19:58:15 +0500</pubDate>
+      <pubDate>Thu, 26 Nov 2026 18:04:13 +0500</pubDate>
       <enclosure url="https://github.com/AssabTigleG/ota_updates/releases/download/TigleCollegiate/collegiate_setup.exe"
-                 sparkle:version="5.5.0+50"
+                 sparkle:version="1.9.9+52"
                  sparkle:os="windows"
                  length="0"
                  type="application/octet-stream" />

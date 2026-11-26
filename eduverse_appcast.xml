@@ -5,13 +5,13 @@
     <description>Most recent updates to Eduverse</description>
     <language>en</language>
     <item>
-      <title>Version 1.9.8</title>
-      <sparkle:version>1.9.8+51</sparkle:version>
+      <title>Version 1.9.9</title>
+      <sparkle:version>1.9.9+52</sparkle:version>
       <eduverse:force>true</eduverse:force>
       <eduverse:lockout>false</eduverse:lockout>
       <description>
         <![CDATA[
-          <h2>What's New in 1.9.8</h2>
+          <h2>What's New in 1.9.9</h2>
 
           <h3>Institutional Branding & Export Alignment</h3>
           <ul>
@@ -34,7 +34,7 @@
 
           <h3>Checklist Interactivity & Autosaving</h3>
           <ul>
-            <li><strong>Three-State Cycling Status:</strong> The ÃƒÂ¢Ã…â€œÃ¢â‚¬Å“ or ÃƒÂ¢Ã…â€œÃ¢â‚¬Â¢ verification column now cycles dynamically on click (unmarked -> ÃƒÂ¢Ã…â€œÃ¢â‚¬Å“ Met -> ÃƒÂ¢Ã…â€œÃ¢â‚¬Â¢ Action Needed -> unmarked) with soft green and red visual highlight indicators.</li>
+            <li><strong>Three-State Cycling Status:</strong> The ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ or ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ verification column now cycles dynamically on click (unmarked -> ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ Met -> ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Action Needed -> unmarked) with soft green and red visual highlight indicators.</li>
             <li><strong>Seamless Remarks Modal:</strong> Tapping the remarks column launches a localized editor sheet, preventing layout overflow bugs and popping safely without interrupting the primary grid detail view.</li>
             <li><strong>Background Persistence:</strong> Any edits to checkboxes or remarks automatically write and save to the local Isar database instantly with zero lag.</li>
           </ul>
@@ -59,9 +59,9 @@
           </ul>
         ]]>
       </description>
-      <pubDate>Wed, 18 Nov 2026 09:54:34 +0500</pubDate>
+      <pubDate>Thu, 26 Nov 2026 18:04:13 +0500</pubDate>
       <enclosure url="https://github.com/AssabTigleG/ota_updates/releases/download/Release/eduverse_setup.exe"
-                 sparkle:version="1.9.8+51"
+                 sparkle:version="1.9.9+52"
                  sparkle:os="windows"
                  length="0"
                  type="application/octet-stream" />
