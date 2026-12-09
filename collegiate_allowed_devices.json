@@ -88,6 +88,13 @@
       "restrictedModules": [],
       "restrictionMode": "lock",
       "allowDemoSeeding": false
+    },
+    "52E1A54C-1E48-4A0D-908A-E030BE39DF99": {
+      "label": "Developer Windows",
+      "role": "developer",
+      "restrictedModules": [],
+      "restrictionMode": "hide",
+      "allowDemoSeeding": true
     }
   }
 }
