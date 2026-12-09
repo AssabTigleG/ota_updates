@@ -6,11 +6,11 @@
     <description>Most recent updates to Tigle Ledger Online</description>
     <language>en</language>
     <item>
-      <title>Version 1.0.5</title>
-      <sparkle:version>1.0.5+6</sparkle:version>
+      <title>Version 1.0.6</title>
+      <sparkle:version>1.0.6+7</sparkle:version>
       <description>
         <![CDATA[
-          <h2>What's New in 1.0.5</h2>
+          <h2>What's New in 1.0.6</h2>
           <ul>
             <li>Initial Production Release of Tigle Ledger Online.</li>
             <li>Double-entry commercial wholesale bazaar accounting (Jama / Banam).</li>
@@ -20,9 +20,9 @@
           </ul>
         ]]>
       </description>
-      <pubDate>Mon, 30 Nov 2026 22:00:22 +0500</pubDate>
+      <pubDate>Wed, 09 Dec 2026 13:15:13 +0500</pubDate>
       <enclosure url="https://github.com/AssabTigleG/ota_updates/releases/download/TigleLedger/tigle_ledger_setup.exe"
-                 sparkle:version="1.0.5+6"
+                 sparkle:version="1.0.6+7"
                  type="application/octet-stream" />
     </item>
   </channel>
